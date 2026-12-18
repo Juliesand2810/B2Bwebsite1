@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="da"> <!-- Her starter HTML-siden; lang="da" fortæller browseren at sproget er dansk. -->
+<head> <!-- Head indeholder indstillinger og filer, som browseren skal kende før siden vises. -->
+    <meta charset="UTF-8"> <!-- UTF-8 gør at danske bogstaver som æ, ø og å vises rigtigt. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Fortæller mobilen at siden skal passe til skærmens bredde. -->
+    <title>SPORT 24 | Team B2B</title> <!-- Teksten her bliver vist som sidens navn i browserfanen. -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Gør forbindelsen til Google Fonts klar, så skrifttypen hentes hurtigere. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Gør også forbindelsen til Googles fontfiler klar. -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <!-- Henter skrifttypen Noto Sans og de tykkelser siden bruger. -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Forbinder HTML-siden med CSS-filen, der bestemmer farver og udseende. -->
+</head>
+
+<body> <!-- Body indeholder det synlige indhold. Åbne tags starter elementer, og deres slut-tags lukker dem. Indryk viser elementer inde i hinanden. class bruges af CSS, data-attributter af JavaScript, og aria-tekster hjælper skærmlæsere. -->
+
+<header class="site-header"> <!-- HEADER --> <!-- Header er sidens topbjælke med menu, logo, søgning og ikoner. -->
+  <div class="header-left"> <!-- Venstre side: menuknap og navigation til produktkategorier. -->
+    <img src="images/Burgermenu.svg"
+         alt="Menu"
+         class="burger-icon"> <!-- Viser ikonet til menuen; src er billedfilen og alt er en tekstbeskrivelse. -->
+
+    <nav class="main-nav"> <!-- Nav samler links, der bruges til at finde rundt på siden. -->
+      <a href="#">Kvinder</a> <!-- a er et link; # betyder at linket ikke har en rigtig destination endnu. -->
+      <a href="#">Mænd</a> <!-- Link til kategorien Mænd. Destinationen er endnu ikke sat. -->
+      <a href="#">Børn</a> <!-- Link til kategorien Børn. Destinationen er endnu ikke sat. -->
+      <a href="#">Aktiviteter</a> <!-- Link til kategorien Aktiviteter. Destinationen er endnu ikke sat. -->
+    </nav>
+  </div>
+
+  <div class="header-logo"> <!-- Logoet placeres i midten af sidens topbjælke. -->
+    <img src="images/Sport.24_Logo.png"
+         alt="SPORT 24"> <!-- Viser SPORT 24-logoet fra billedmappen. -->
+  </div>
+
+  <div class="header-right"> <!-- Højre side: søgefelt og genveje til favoritter, profil og kurv. -->
+    <div class="search-box"> <!-- Søgeboksen samler søgeikon og tekstfelt. -->
+      <img src="images/Søg%20ikon.svg" alt=""> <!-- Søgeikonet er kun pynt, så alt-attributten er tom. -->
+      <input type="text" placeholder="Hvad leder du efter?"> <!-- Input giver brugeren et felt at skrive sin søgning i. -->
+    </div>
+
+    <img src="images/Hjerte%20ikon.svg"
+         alt="Favoritter"
+         class="header-icon"> <!-- Viser hjerteikonet; alt forklarer ikonet for skærmlæsere. -->
+
+    <img src="images/Profil%20ikon.svg"
+         alt="Profil"
+         class="header-icon"> <!-- Viser profilikonet. -->
+
+    <img src="images/Kurv%20ikon.svg"
+         alt="Indkøbskurv"
+         class="header-icon"> <!-- Viser indkøbskurvens ikon. -->
+  </div>
+</header>
+
+<section class="hero"> <!-- HERO --> <!-- Hero er det store velkomstområde øverst på siden. -->
+
+    <img 
+        src="images/Merch billede.png" 
+        alt="SPORT 24 Team B2B"
+        class="hero-image"
+    > <!-- Bredt bannerbillede; src vælger billedet og alt beskriver det. -->
+
+    <div class="hero-content"> <!-- Denne boks samler teksten og knapperne, som ligger oven på billedet. -->
+        <p class="hero-label">SPORT 24 TEAM B2B</p> <!-- Lille mærkat over hovedoverskriften. -->
+
+        <h1>Vi gør ideer<br>til virkelighed</h1> <!-- Sidens vigtigste overskrift; br laver et linjeskift midt i teksten. -->
+
+        <p class="hero-text"> <!-- Et kort afsnit, der fortæller hvad SPORT 24 Team B2B tilbyder. -->
+            Fra koncept til design til produkter, der afspejler jeres identitet.
+            Vi samler kompetencerne og skaber løsninger, der passer til jer.
+        </p>
+
+        <div class="hero-buttons"> <!-- Boks, der holder de to handlingsknapper samlet. -->
+            <a href="#merch-contact" class="hero-button">Lad os få en snak</a> <!-- Linkknap, der hopper ned til kontaktsektionen med id="merch-contact". -->
+            <a href="#" class="hero-button">Nyhedsbrev</a> <!-- Linkknap til nyhedsbrev; # er en midlertidig destination. -->
+        </div>
+    </div>
+
+</section>
+
+<section class="kompetencesektion" aria-labelledby="solutions-title"> <!-- SEKTION 1: LØSNINGER --> <!-- Section samler alle kompetencekortene; aria-labelledby forbinder den med overskriften. -->
+    <div class="kompetenceindhold"> <!-- Inderboks holder indholdet på linje og med en passende bredde. -->
+        <header class="kompetenceoverskrift"> <!-- Header samler titel og forklaring for denne sektion. -->
+            <p class="kompetencelabel">VORES KOMPETENCER</p> <!-- p viser en lille kategorioverskrift over den store titel. -->
+            <h2 id="solutions-title">Mere end bare produkter</h2> <!-- h2 er sektionens overskrift; id bruges af aria-labelledby ovenfor. -->
+            <p class="kompetencebeskrivelse"> <!-- p forklarer kort hvad virksomheden kan hjælpe kunder med. -->
+                Fra idé til færdigt produkt hjælper vi klubber og virksomheder med at skabe en stærk og sammenhængende identitet.
+                Vi tilbyder alt fra design og merchandise til markedsføring – enten som enkelte ydelser eller i kombination, alt efter dit behov.
+            </p>
+        </header>
+
+        <div class="kompetencenavigation" role="group" aria-label="Navigering mellem løsninger"> <!-- Denne boks holder knapperne, der flytter karusellen til venstre eller højre. -->
+            <button class="karuselknap" type="button" data-slide="previous" aria-label="Vis forrige løsninger"> <!-- button er en knap; data-slide fortæller JavaScript at gå til forrige kort. -->
+                <svg aria-hidden="true" viewBox="0 0 24 24"> <!-- svg tegner pilen inde i knappen. -->
+                    <path d="m15 18-6-6 6-6"></path> <!-- path beskriver selve stregen, der bliver til en venstrepil. -->
+                </svg>
+            </button>
+            <button class="karuselknap" type="button" data-slide="next" aria-label="Vis næste løsninger"> <!-- Denne knap bruger data-slide="next" for at vise næste kort. -->
+                <svg aria-hidden="true" viewBox="0 0 24 24"> <!-- svg holder formen på højrepilen. -->
+                    <path d="m9 18 6-6-6-6"></path> <!-- path tegner højrepilen. -->
+                </svg>
+            </button>
+        </div>
+
+        <div class="kompetencekarusel" role="region" aria-label="Løsninger" tabindex="0"> <!-- Karusellen kan rulles vandret; tabindex gør den mulig at fokusere med tastatur. -->
+            <div class="kompetencekortliste"> <!-- Denne boks holder alle kortene på en række. -->
+                <article class="kompetencekort designkort"> <!-- Kort 1: design og udvikling af klubtøj. -->
+                    <img
+                        class="kompetencekort-billede"
+                        src="images/designogudvikling.png"
+                        alt="Design og udvikling af klubtøj"
+                    > <!-- Billede til kortet; alt fortæller hvad billedet viser. -->
+                    <div class="kompetencekort-indhold"> <!-- Boks med kortets titel og liste over ydelser. -->
+                        <h3>Design og Udvikling</h3> <!-- h3 er overskriften for dette enkelte kort. -->
+                        <ul> <!-- ul betyder en liste med punkter. -->
+                            <li>Design af klubtøj. Vi hjælper gerne med alle elementer af klubbens tøj.</li> <!-- li er ét punkt på listen. -->
+                            <li>Specialdesignede produkter</li> <!-- li er endnu en ydelse på listen. -->
+                            <li>Materiale- og farvevalg</li> <!-- li fortæller om hjælp til valg af materialer og farver. -->
+                            <li>Produktion og tryk</li> <!-- li fortæller om produktion og tryk. -->
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="kompetencekort merchandisekort"> <!-- Kort 2: produkter og merchandise. -->
+                    <img
+                        class="kompetencekort-billede"
+                        src="images/katalog.png"
+                        alt="Katalog med klubbens merchandise"
+                    > <!-- Billede, der viser kataloget med merchandise. -->
+                    <div class="kompetencekort-indhold"> <!-- Boks med kortets titel og punkter om merchandise. -->
+                        <h3>Produkter &amp; Merchandise</h3> <!-- h3 navngiver kortet. -->
+                        <ul> <!-- ul samler de ydelser, der hører til kortet. -->
+                            <li>Klubbens merchandise</li> <!-- li beskriver hjælp med klubbens merchandise. -->
+                            <li>Sortiment og produktvalg</li> <!-- li beskriver hjælp til at vælge produkter. -->
+                            <li>Klubidentitet på produkter</li> <!-- li beskriver klubbens identitet på produkterne. -->
+                            <li>Salgsløsninger</li> <!-- li beskriver forskellige måder at sælge produkterne på. -->
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="kompetencekort markedsfoeringskort"> <!-- Kort 3: grafisk design og markedsføring. -->
+                    <img
+                        class="kompetencekort-billede"
+                        src="images/grafiskdesign.png"
+                        alt="Grafisk design og markedsføring for klubber"
+                    > <!-- Billede, der passer til grafisk design og markedsføring. -->
+                    <div class="kompetencekort-indhold"> <!-- Boks med overskrift og eksempler på markedsføringsydelser. -->
+                        <h3>Grafisk design &amp; Markedsføring</h3> <!-- h3 navngiver kortets emne. -->
+                        <ul> <!-- ul samler eksemplerne som en punktliste. -->
+                            <li>Grafiske opslag</li> <!-- li er et eksempel på grafisk indhold. -->
+                            <li>Videomateriale</li> <!-- li nævner videomateriale. -->
+                            <li>LED-reklamer</li> <!-- li nævner LED-reklamer. -->
+                            <li>Lanceringskampagner - herunder photoshoots og contentplan</li> <!-- li nævner kampagner og indhold til lanceringer. -->
+                            <li>Kampdagsgrafikker</li> <!-- li nævner grafik til kampdage. -->
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="kompetencekort trykkort"> <!-- Kort 4: tryk, broderi og anden produkttilpasning. -->
+                    <img
+                        class="kompetencekort-billede"
+                        src="images/tryk.png"
+                        alt="Broderet klublogo på merchandise"
+                    > <!-- Billede, der viser et broderet klublogo. -->
+                    <div class="kompetencekort-indhold"> <!-- Boks med titel og liste over muligheder for tilpasning. -->
+                        <h3>Tryk, broderi og tilpasning</h3> <!-- h3 navngiver kortets emne. -->
+                        <ul> <!-- ul holder kortets ydelser i en punktliste. -->
+                            <li>Transfertryk og logotryk</li> <!-- li er ét eksempel på tryk. -->
+                            <li>Sublimering</li> <!-- li nævner en anden trykmetode. -->
+                            <li>Broderi</li> <!-- li nævner broderi. -->
+                            <li>Vævede mærker og badges</li> <!-- li nævner vævede mærker og badges. -->
+                            <li>Individuel tilpasning af merchandise</li> <!-- li nævner personlig tilpasning af merchandise. -->
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="processektion"> <!-- SEKTION 2: VORES PROCES --> <!-- Denne sektion viser de trin, kunden går igennem fra idé til levering. -->
+    <div class="procesindhold"> <!-- Inderboks holder procesindholdet samlet og centreret. -->
+        <header class="procesoverskrift"> <!-- Header samler navn og forklaring på processen. -->
+            <p class="proceslabel">VORES PROCESS</p> <!-- p viser en lille label over overskriften. -->
+            <h2>Fra ide til færdigt produkt</h2> <!-- h2 er den store titel for hele processektionen. -->
+            <p class="procesbeskrivelse"> <!-- p forklarer hvordan samarbejdet foregår. -->
+                Uanset om du repræsenterer en klub, forening eller virksomhed, hjælper vi dig fra
+                de første idéer til færdige produkter. Gennem tæt dialog og et samlet samarbejde
+                skaber vi en løsning, der tager udgangspunkt i dine behov og ønsker.
+            </p>
+        </header>
+
+        <div class="procestrinliste"> <!-- Denne boks indeholder de fire procestrin. -->
+            <details class="procestrin"> <!-- Trin 1: afklar kundens behov og idé. --> <!-- details er et fold-ud-element, som browseren selv kan åbne og lukke. -->
+                <summary> <!-- summary er den synlige række, man klikker på for at åbne trinnet. -->
+                    <span class="procesnummer">01</span> <!-- span viser trinnets nummer. -->
+                    <span class="procesnavn">BEHOV &amp; IDÉ</span> <!-- span viser navnet på procestrinnet. -->
+                    <span class="proceshandling">Læs mere</span> <!-- span viser teksten der fortæller, at man kan læse mere. -->
+                    <span class="procespil" aria-hidden="true"></span> <!-- Tom span tegner pilen via CSS. aria-hidden skjuler pynt for skærmlæsere. -->
+                </summary>
+                <p>Vi starter med en dialog om dine ønsker, behov og idéer. Sammen afdækker vi, hvad du gerne vil opnå, og hvilke muligheder der passer bedst til dig. Det giver os et fælles udgangspunkt for at udvikle den helt rigtige løsning.</p> <!-- p er forklaringen, som bliver synlig når trinnet åbnes. -->
+            </details>
+
+            <details class="procestrin"> <!-- Trin 2: udvikl design og vælg produkter. -->
+                <summary> <!-- Klik på summary-rækken for at vise eller skjule forklaringen. -->
+                    <span class="procesnummer">02</span> <!-- Nummeret gør rækkefølgen tydelig. -->
+                    <span class="procesnavn">DESIGN &amp; UDVIKLING</span> <!-- Navnet fortæller hvad dette trin handler om. -->
+                    <span class="proceshandling">Læs mere</span> <!-- Denne tekst bliver ændret af JavaScript, når trinnet åbnes. -->
+                    <span class="procespil" aria-hidden="true"></span> <!-- Pyntesymbolet viser en pil. -->
+                </summary>
+                <p>Med udgangspunkt i dine ønsker udvikler vi design og produktløsninger. Vi rådgiver om materialer, farver, pasform og produktvalg og sammensætter de elementer, der skal indgå i løsningen. Undervejs præsenterer vi forslag, som justeres frem mod det endelige resultat.</p> <!-- Teksten inde i det foldbare procestrin. -->
+            </details>
+
+            <details class="procestrin"> <!-- Trin 3: producer og kvalitetssikr produkterne. -->
+                <summary> <!-- summary er den klikbare overskriftsrække for trin 3. -->
+                    <span class="procesnummer">03</span> <!-- Nummeret viser at dette er tredje trin. -->
+                    <span class="procesnavn">PRODUKTION &amp; KLARGØRING</span> <!-- Trinnets titel. -->
+                    <span class="proceshandling">Læs mere</span> <!-- Læs mere-teksten skifter til Læs mindre når man åbner trinnet. -->
+                    <span class="procespil" aria-hidden="true"></span> <!-- Pil, som CSS drejer når trinnet åbnes. -->
+                </summary>
+                <p>Når designet er godkendt, sætter vi produktionen i gang. Vi står for kontakten til leverandører, koordinering af produktionen og kvalitetssikring af de færdige produkter. Samtidig sørger vi for, at tryk, broderi og øvrige detaljer udføres som aftalt.</p> <!-- Forklarer hvad der sker under produktion og klargøring. -->
+            </details>
+
+            <details class="procestrin"> <!-- Trin 4: klargør og lever den færdige løsning. -->
+                <summary> <!-- summary er overskriftsrækken man klikker på. -->
+                    <span class="procesnummer">04</span> <!-- Nummeret viser at dette er det sidste trin. -->
+                    <span class="procesnavn">LEVERING &amp; FÆRDIG LØSNING</span> <!-- Trinnets titel. -->
+                    <span class="proceshandling">Læs mere</span> <!-- Viser om forklaringen kan åbnes eller lukkes. -->
+                    <span class="procespil" aria-hidden="true"></span> <!-- Pilen viser om rækken er foldet ud. -->
+                </summary>
+                <p>Når produkterne er færdige, sørger vi for, at de bliver pakket og leveret. Vi sikrer, at alle dele af bestillingen er på plads, så du modtager en samlet løsning, der er klar til brug.</p> <!-- Beskriver hvordan kunden får den færdige løsning. -->
+            </details>
+        </div>
+    </div>
+</section>
+
+<section class="kundecasesektion" id="partners"> <!-- SEKTION 3: KUNDECASES --> <!-- Denne sektion viser eksempler på samarbejde; id="partners" bruges som et linkmål. -->
+    <div class="kundecaseindhold"> <!-- Inderboks holder kundecasesektionen på samme linje som de andre sektioner. -->
+        <header class="kundecaseoverskrift"> <!-- Header samler sektionens lille label, overskrift og introduktion. -->
+            <p class="kundecaselabel">SAMARBEJDER</p> <!-- p viser sektionens lille label. -->
+            <h2>SÅDAN SIGER VORES SAMARBEJDSPARTNERE</h2> <!-- h2 er hovedoverskriften for kundecases. -->
+            <p class="kundecasebeskrivelse"> <!-- p fortæller kort hvad man kan se i kundecasekortene. -->
+                Vi har gennem årene skabt løsninger for en lang række kunder – fra mindre opgaver til større og mere komplekse samarbejder.
+                Gå på opdagelse i udvalgte samarbejder, og se, hvordan vi omsætter forskellige behov og idéer til konkrete produkter og løsninger.
+            </p>
+        </header>
+
+        <div class="kundecasenavigation" role="group" aria-label="Navigering mellem kundecases"> <!-- Boks til knapperne, der flytter kundecasekarusellen. -->
+            <button class="karuselknap kundecasepil kundecasepil--forrige" type="button" data-partner-slide="previous" aria-label="Vis forrige kundecase"></button> <!-- Knap med data-partner-slide="previous" går tilbage til forrige kundecase. -->
+            <button class="karuselknap kundecasepil kundecasepil--naeste" type="button" data-partner-slide="next" aria-label="Vis næste kundecase"></button> <!-- Knap med data-partner-slide="next" går videre til næste kundecase. -->
+        </div>
+
+        <div class="kundecasekarusel"> <!-- Karusel er en vandret række, som man kan rulle gennem. -->
+            <div class="kundecasekortliste"> <!-- Denne boks holder alle kundecasekortene samlet. -->
+                <article class="kundecasekort"> <!-- Kundecase: Sport- & Event Group. --> <!-- article er ét samlet kort med billede, tekst og link. -->
+                    <img src="images/sportogevent.png" alt="Sport- &amp; Event Group klubtrøjer"> <!-- Billede fra casen; alt-teksten beskriver indholdet. -->
+                    <div class="kundecasekort-indhold"> <!-- Denne boks samler kortets tekst og link. -->
+                        <h3>Sport- &amp; Event Group</h3> <!-- h3 er navnet på kunden eller casen. -->
+                        <p>Design af to eventtrøjer med tilhørende branding og markedsføring.</p> <!-- p giver en kort opsummering af arbejdet i casen. -->
+                        <a class="kundecaselink" href="sport-event-group.html">Kom tættere på casen</a> <!-- a er et link; href peger på Sport- & Event Groups egen side. -->
+                    </div>
+                </article>
+
+                <article class="kundecasekort"> <!-- Kundecase: Silkeborg IF. -->
+                    <img src="images/sif.png" alt="Silkeborg IF tredje trøje"> <!-- Billede fra Silkeborg IF-casen. -->
+                    <div class="kundecasekort-indhold"> <!-- Boks med navn, beskrivelse og link. -->
+                        <h3>Silkeborg IF 3. Trøje</h3> <!-- Kundens eller casens navn. -->
+                        <p> <!-- p beskriver kort arbejdet med trøjen og kampagnen. -->
+                            Udvikling og lancering af en ny tredje trøje med en samlet kampagne fra
+                            contentplan og photoshoot til kampdagsgrafik, merchandise og stadionaktivering.
+                        </p>
+                        <a class="kundecaselink" href="#">Kom tættere på casen</a> <!-- Linket er ikke koblet til en rigtig side endnu; # er en pladsholder. -->
+                    </div>
+                </article>
+
+                <article class="kundecasekort"> <!-- Kundecase: Sønderjyske Fodbold & Ishockey. -->
+                    <img src="images/sji.png" alt="Sønderjyske Fodbold og Ishockey spillere"> <!-- Billede, der viser samarbejdet med Sønderjyske. -->
+                    <div class="kundecasekort-indhold"> <!-- Boks med navn, beskrivelse og link. -->
+                        <h3>Sønderjyske Fodbold &amp; Ishockey</h3> <!-- Kundens eller casens navn. -->
+                        <p> <!-- p opsummerer udviklingen af merchandise-kollektionen. -->
+                            Udvikling af en komplet merchandise-kollektion med fokus på produktudvalg,
+                            materialer og visuelt design.
+                        </p>
+                        <a class="kundecaselink" href="#">Kom tættere på casen</a> <!-- Linket er en pladsholder, indtil casens side findes. -->
+                    </div>
+                </article>
+
+                <article class="kundecasekort"> <!-- Kundecase: DGI. -->
+                    <img src="images/DGI.png" alt="DGI børnet-shirts i fem farver"> <!-- Billede af DGI-produkterne. -->
+                    <div class="kundecasekort-indhold"> <!-- Boks med navn, beskrivelse og link. -->
+                        <h3>DGI Børne t-shirts</h3> <!-- Kundens eller casens navn. -->
+                        <p> <!-- p fortæller kort om motiverne til DGI's håndboldlejr. -->
+                            Udvikling af 5 grafiske børne motiver til DGI’s håndboldlejr, der blev lanceret i samarbejde med SPORT 24.
+                        </p>
+                        <a class="kundecaselink" href="#">Kom tættere på casen</a> <!-- Linket er en pladsholder, indtil casens side findes. -->
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="teamsektion"> <!-- SEKTION 4: TEAMET --> <!-- Denne sektion præsenterer personerne, der arbejder med merchandise. -->
+    <div class="teamindhold"> <!-- Inderboks holder teamindholdet samlet og centreret. -->
+        <header class="teamoverskrift"> <!-- Header samler en lille label, en overskrift og en introduktion. -->
+            <p class="teamlabel">MØD TEAMET</p> <!-- p viser en lille label før overskriften. -->
+            <h2>MERCHANDISE</h2> <!-- h2 er teamsektionens hovedoverskrift. -->
+            <p class="teambeskrivelse"> <!-- p fortæller hvad teamet kan hjælpe kunder med. -->
+                Vores specialister i merchandise hjælper nogle af landets største klubber og virksomheder
+                med skræddersyede løsninger, der styrker deres brand og identitet. Er I på udkig efter
+                merchandise, der skaber synlighed, så tøv ikke med at kontakte os.
+            </p>
+        </header>
+
+        <div class="teammedlemmer"> <!-- Denne boks holder alle medarbejderkortene samlet. -->
+            <article class="teammedlem"> <!-- Teammedlem med titel og personligt citat. --> <!-- article samler informationen om én medarbejder. -->
+                <img src="images/tommy.png" alt="Tommy Pedersen"> <!-- Portrætbillede; alt fortæller hvem personen er. -->
+                <h3>Tommy Pedersen</h3> <!-- h3 viser medarbejderens navn. -->
+                <p class="teamrolle">Merchandise Manager</p> <!-- p viser medarbejderens jobtitel. -->
+                <p class="teamcitat">“Jeg brænder for merchandise og synes, det er fedt at arbejde med alle de muligheder, det giver.”</p> <!-- p viser et citat fra medarbejderen. -->
+            </article>
+
+            <article class="teammedlem"> <!-- Teammedlem med titel og personligt citat. -->
+                <img src="images/Jonas.png" alt="Jonas Raaby"> <!-- Portrætbillede af Jonas. -->
+                <h3>Jonas Raaby</h3> <!-- Medarbejderens navn. -->
+                <p class="teamrolle">Merchandise Koordinator</p> <!-- Medarbejderens jobtitel. -->
+                <p class="teamcitat">“Jeg elsker, når alle trådene samles, og vi kan se løsningen rundt omkring.”</p> <!-- Medarbejderens citat. -->
+            </article>
+
+            <article class="teammedlem"> <!-- Teammedlem med titel og personligt citat. -->
+                <img src="images/anders.png" alt="Anders Rysgaard"> <!-- Portrætbillede af Anders. -->
+                <h3>Anders Rysgaard</h3> <!-- Medarbejderens navn. -->
+                <p class="teamrolle">Creative Lead</p> <!-- Medarbejderens jobtitel. -->
+                <p class="teamcitat">“Jeg synes, det er fedt at skabe noget, som folk kan spejle sig i.”</p> <!-- Medarbejderens citat. -->
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="merch-contact" id="merch-contact"> <!-- SEKTION 5: MERCHANDISE-KONTAKT --> <!-- Kontaktsektion med mulighed for at skrive eller ringe til merchandise-manageren. -->
+    <div class="merch-contact-inner"> <!-- Inderboks placerer tekst og billede ved siden af hinanden. -->
+        <div> <!-- Denne boks samler kontaktpersonens titel, navn, tekst og kontaktveje. -->
+            <p class="merch-contact-label">MERCHANDISE MANAGER</p> <!-- p viser kontaktpersonens rolle. -->
+            <h2>Tommy Pedersen</h2> <!-- h2 viser navnet på den person, man kan kontakte. -->
+            <p class="merch-contact-intro"> <!-- p forklarer hvad kontaktpersonen kan hjælpe med. -->
+                Tommy er vores ekspert i merchandise og har bl.a. hjulpet nogle af landets største klubber.
+                Er du på udkig efter merchandiseløsninger, der kan øge jeres synlighed, så tøv ikke med
+                at række ud til Tommy.
+            </p>
+            <div class="merch-contact-links"> <!-- Denne boks samler e-mail og telefonnummer. -->
+                <span>topy@gmail.com</span> <!-- span viser e-mailadressen. -->
+                <span>30 46 21 33</span> <!-- span viser telefonnummeret. -->
+            </div>
+        </div>
+        <img src="images/tomymerch.png" alt="Tommy Pedersen med klubmerchandise"> <!-- Billede af kontaktpersonen; alt-teksten beskriver hvem billedet viser. -->
+    </div>
+</section>
+
+<footer class="site-footer"> <!-- FOOTER --> <!-- Footer er den nederste del af siden. -->
+    <img src="images/Footer.png" alt="SPORT 24 footer med kontakt-, service- og leveringsinformation"> <!-- Billedet viser sidens kontakt-, service- og leveringsinformation. -->
+</footer>
+
+<script src="script.js" defer></script> <!-- Henter JavaScript, som styrer karusellerne og knapperne på procestrinene. defer betyder at det venter til HTML'en er læst. -->
+</body>
+</html>
+
